@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: topsis_ujjwala_102317185
+Version: 0.0.1
+Summary: TOPSIS implementation
+Author-email: Ujjwala Thakur <ujjwalathakur111@gmail.com>
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: pandas
+Requires-Dist: numpy
+Dynamic: license-file
+
+# Topsis-Ujjwala-123456
+
+TOPSIS Python Package
+
+Usage:
+
+topsis data.csv "1,1,1,1,1" "+,+,-,+,+" result.csv
